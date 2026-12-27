@@ -1,6 +1,6 @@
 # rsg-gangs documentation
 
-For server owners and developers. Version 3.6.0.
+For server owners and developers. Version 3.6.1.
 
 ## Contents
 

@@ -9,7 +9,6 @@ RSGGangsClient = {
 
 local menuOpen = false
 local uiFocus = false
-local currentState = { inGang = false }
 
 function RSGGangsClient.Notify(description, nType)
     RSGCore.Functions.Notify({
@@ -109,7 +108,6 @@ end)
 ---------------------------------------------------------------------
 RegisterNetEvent('rsg-gangs:client:setState', function(state)
     state = state or { inGang = false }
-    currentState = state
     RSGGangsClient.receivedState = true
     RSGGangsClient.gangName = state.gang and state.gang.name or nil
 

@@ -16,7 +16,6 @@ local memberIndex = {} -- [citizenid] = gangName (O(1) lookup instead of scannin
 RSGGangs.Gangs = Gangs
 RSGGangs.Loaded = false
 
-local pendingGangNames = {}
 local pendingMembershipChange = {}
 local pendingInvites = {} -- [citizenid] = { gangName, invitedBy, inviterSrc, expires }
 
@@ -436,10 +435,6 @@ local function findGangByMember(citizenid)
     return name and Gangs[name] or nil
 end
 
-local function addMember(gang, citizenid, rank, src, name)
-    gang.members[citizenid] = { rank = rank, source = src, name = name }
-    memberIndex[citizenid] = gang.name
-end
 
 local function removeMember(gang, citizenid)
     gang.members[citizenid] = nil

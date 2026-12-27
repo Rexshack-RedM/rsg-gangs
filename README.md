@@ -2,7 +2,7 @@
 
 Player-run gangs ("outfits") for the RSG Framework: ranks and permissions, a shared bank, a chuck wagon that acts as the gang base, deployable camp equipment, crafting stations and an upgradable strongbox stash.
 
-Version 3.6.0. Full reference: [DOCS.md](DOCS.md).
+Version 3.6.1. Full reference: [DOCS.md](DOCS.md).
 
 Gang membership, ranks, permissions and the bank are handled by **rsg-society**. rsg-gangs adds the gameplay: wagon, camp equipment, crafting, strongbox, turf, bounties, rivals and the staff panel.
 

@@ -1,4 +1,3 @@
-local RSGCore = exports['rsg-core']:GetCoreObject()
 
 -- The wagon is spawned and owned by a player's client. The server does NOT depend on being
 -- able to see that entity: it keeps a registry entry per gang that nearby clients keep alive

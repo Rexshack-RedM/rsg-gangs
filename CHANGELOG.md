@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.6.1
+
+### Removed
+- Unused variables and an unused `addMember` function.
+
 ## 3.6.0
 
 ### Changed

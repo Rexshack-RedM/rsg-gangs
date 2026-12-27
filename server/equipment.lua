@@ -1,4 +1,3 @@
-local RSGCore = exports['rsg-core']:GetCoreObject()
 
 local equipmentEntities = {} -- [gangName][itemId][instanceId] = netId
 local pendingSpawns = {}     -- [instanceId] = os.time() the spawn request expires

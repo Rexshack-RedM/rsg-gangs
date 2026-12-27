@@ -1,6 +1,5 @@
 local RSGCore = exports['rsg-core']:GetCoreObject()
 
-local CRAFT_DISTANCE = 6.0
 
 local function findStation(stationId)
     for _, station in ipairs((Config.Crafting and Config.Crafting.stations) or {}) do
